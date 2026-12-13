@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Criar conta na Umbra</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="auth">
+  <div class="glow a"></div>
+  <div class="container nav"><a class="logo" href="index.html"><i></i>Umbra</a></div>
+  <main class="container auth-in">
+    <div class="auth-card rise">
+      <div>
+        <h1>Criar conta</h1>
+        <p class="sub">Leva menos de um minuto.</p>
+      </div>
+      <form data-prototipo>
+        <div class="field">
+          <label for="nome">Nome</label>
+          <input id="nome" type="text" placeholder="Seu nome" autocomplete="name" required>
+        </div>
+        <div class="field">
+          <label for="email">E-mail</label>
+          <input id="email" type="email" placeholder="voce@email.com" autocomplete="email" required>
+        </div>
+        <div class="field">
+          <label for="senha">Senha</label>
+          <input id="senha" type="password" placeholder="Mínimo de 8 caracteres" autocomplete="new-password" minlength="8" required>
+        </div>
+        <div class="field">
+          <label for="confirma">Confirmar senha</label>
+          <input id="confirma" type="password" placeholder="Repita a senha" autocomplete="new-password" minlength="8" required>
+        </div>
+        <div class="check">
+          <input id="termos" type="checkbox" required>
+          <label for="termos">Li e aceito os termos de uso e a política de privacidade.</label>
+        </div>
+        <button class="btn btn-lg btn-block" type="submit">Criar conta</button>
+        <div class="status" role="status" aria-live="polite"></div>
+      </form>
+      <div class="alt-line">Já tem conta? <a class="link" href="entrar.html">Entrar</a></div>
+    </div>
+  </main>
+</div>
+<script src="script.js"></script>
+</body>
+</html>

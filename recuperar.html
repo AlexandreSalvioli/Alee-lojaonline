@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Recuperar senha da Umbra</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="auth">
+  <div class="glow a"></div>
+  <div class="container nav"><a class="logo" href="index.html"><i></i>Umbra</a></div>
+  <main class="container auth-in">
+    <div class="auth-card rise">
+      <div>
+        <h1>Recuperar senha</h1>
+        <p class="sub">Informe seu e-mail e enviaremos um link para criar uma nova senha.</p>
+      </div>
+      <form data-prototipo>
+        <div class="field">
+          <label for="email">E-mail</label>
+          <input id="email" type="email" placeholder="voce@email.com" autocomplete="email" required>
+        </div>
+        <button class="btn btn-lg btn-block" type="submit">Enviar link</button>
+        <div class="status" role="status" aria-live="polite"></div>
+      </form>
+      <div class="alt-line"><a class="link" href="entrar.html">Voltar para o login</a></div>
+    </div>
+  </main>
+</div>
+<script src="script.js"></script>
+</body>
+</html>

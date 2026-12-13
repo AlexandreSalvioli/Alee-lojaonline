@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Entrar na Umbra</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="auth">
+  <div class="glow a"></div>
+  <div class="container nav"><a class="logo" href="index.html"><i></i>Umbra</a></div>
+  <main class="container auth-in">
+    <div class="auth-card rise">
+      <div>
+        <h1>Entrar</h1>
+        <p class="sub">Acesse sua conta para ver seus pedidos e códigos.</p>
+      </div>
+      <form data-prototipo>
+        <div class="field">
+          <label for="email">E-mail</label>
+          <input id="email" type="email" placeholder="voce@email.com" autocomplete="email" required>
+        </div>
+        <div class="field">
+          <div class="label-row"><label for="senha">Senha</label><a href="recuperar.html">Esqueci a senha</a></div>
+          <input id="senha" type="password" placeholder="Sua senha" autocomplete="current-password" required>
+        </div>
+        <button class="btn btn-lg btn-block" type="submit">Entrar</button>
+        <div class="status" role="status" aria-live="polite"></div>
+      </form>
+      <div class="alt-line">Ainda não tem conta? <a class="link" href="cadastro.html">Criar conta</a></div>
+    </div>
+  </main>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
